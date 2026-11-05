@@ -1,14 +1,16 @@
 <p align="right"><a href="https://github.com/FenjuFu">English</a> · <b>中文</b></p>
 
+<img src="assets/spark-banner.png" width="100%" alt="Fenju Fu — Open source, sparked by people. Purple Spark character with a laptop and flame companion.">
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-zh-dark.svg">
-  <img alt="符芬菊 Fenju Fu · 开源项目运营 Developer Relations · 北京大学新闻与传播硕士" src="assets/header-zh-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-zh-dark.svg">
+  <img src="assets/about-zh-light.svg" width="100%" alt="关于符芬菊：讯飞开源 DevRel，北京大学，社区建设与上游贡献。">
 </picture>
 
 <p align="center">
-  <a href="mailto:fufenjupku@gmail.com"><img src="https://img.shields.io/badge/Email-fufenjupku%40gmail.com-a3161b?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Peking_University-M.A.-a3161b?style=flat-square" alt="Peking University">
-  <img src="https://img.shields.io/badge/Focus-DevRel_%C2%B7_Open_Source_%C2%B7_AI_Agent-0969da?style=flat-square" alt="Focus">
+  <a href="mailto:fufenjupku@gmail.com"><img src="https://img.shields.io/badge/Email-fufenjupku%40gmail.com-8150ce?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Peking_University-M.A.-8150ce?style=flat" alt="Peking University">
+  <img src="https://img.shields.io/badge/Focus-DevRel_%C2%B7_Open_Source_%C2%B7_AI_Agent-9673ca?style=flat" alt="Focus">
 </p>
 
 ## 🚀 讯飞开源 · iFlytek Open Source
@@ -24,7 +26,10 @@
   </picture>
 </a>
 
-参与运营的项目：[Astron Agent](https://github.com/iflytek/astron-agent) ![stars](https://img.shields.io/github/stars/iflytek/astron-agent?style=flat-square&label=%E2%98%85&color=a3161b) · [Astron RPA](https://github.com/iflytek/astron-rpa) ![stars](https://img.shields.io/github/stars/iflytek/astron-rpa?style=flat-square&label=%E2%98%85&color=a3161b) · [SkillHub](https://github.com/iflytek/skillhub) ![stars](https://img.shields.io/github/stars/iflytek/skillhub?style=flat-square&label=%E2%98%85&color=a3161b) · [Spark-X2.5](https://github.com/XHToken/Spark-X2.5)
+参与运营的项目：[Astron Agent](https://github.com/iflytek/astron-agent) ![stars](https://img.shields.io/github/stars/iflytek/astron-agent?style=flat&label=%E2%98%85&color=8150ce) · [Astron RPA](https://github.com/iflytek/astron-rpa) ![stars](https://img.shields.io/github/stars/iflytek/astron-rpa?style=flat&label=%E2%98%85&color=8150ce) · [SkillHub](https://github.com/iflytek/skillhub) ![stars](https://img.shields.io/github/stars/iflytek/skillhub?style=flat&label=%E2%98%85&color=8150ce) · [Spark-X2.5](https://github.com/XHToken/Spark-X2.5)
+
+<details>
+<summary>项目里程碑与荣誉 · 展开时间线</summary>
 
 | 时间 | 项目 | 里程碑 |
 | :-- | :-- | :-- |
@@ -49,6 +54,8 @@
 | 2025.09 – 2026.01 | Astron Agent | OpenLeaderboard 活跃度 · 中国 Agent 第一 |
 
 <sub>来源：[讯飞开源里程碑](https://opensource.iflytek.com/milestone)</sub>
+
+</details>
 
 ## 🌍 上游开源贡献 · Upstream Contributions
 
@@ -77,7 +84,7 @@
 
 ## 🧭 专长 · Expertise
 
-![DevRel](https://img.shields.io/badge/开发者关系-DevRel-a3161b?style=flat-square) ![Community](https://img.shields.io/badge/社区运营-Community-a3161b?style=flat-square) ![Governance](https://img.shields.io/badge/开源治理-Governance-a3161b?style=flat-square) ![Growth](https://img.shields.io/badge/数据驱动增长-Growth-0969da?style=flat-square) ![Events](https://img.shields.io/badge/黑客松与活动-Events-0969da?style=flat-square) ![Content](https://img.shields.io/badge/技术内容与布道-Content-0969da?style=flat-square) ![AI Agent](https://img.shields.io/badge/AI_Agent-MCP_·_Skills-1f2328?style=flat-square) ![Automation](https://img.shields.io/badge/自动化-GitHub_Actions-1f2328?style=flat-square&logo=githubactions&logoColor=white)
+![DevRel](https://img.shields.io/badge/开发者关系-DevRel-8150ce?style=flat) ![Community](https://img.shields.io/badge/社区运营-Community-8150ce?style=flat) ![Governance](https://img.shields.io/badge/开源治理-Governance-8150ce?style=flat) ![Growth](https://img.shields.io/badge/数据驱动增长-Growth-9673ca?style=flat) ![Events](https://img.shields.io/badge/黑客松与活动-Events-9673ca?style=flat) ![Content](https://img.shields.io/badge/技术内容与布道-Content-9673ca?style=flat) ![AI Agent](https://img.shields.io/badge/AI_Agent-MCP_·_Skills-594269?style=flat) ![Automation](https://img.shields.io/badge/自动化-GitHub_Actions-594269?style=flat&logo=githubactions&logoColor=white)
 
 ---
 

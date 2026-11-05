@@ -2,15 +2,17 @@
 
 <p align="right"><b>English</b> · <a href="https://github.com/FenjuFu/FenjuFu/blob/main/README.zh-CN.md">中文</a></p>
 
+<img src="assets/spark-banner.png" width="100%" alt="Fenju Fu — Open source, sparked by people. Purple Spark character with a laptop and flame companion.">
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Fenju Fu · Developer Relations · Open Source Community · Peking University" src="assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-en-dark.svg">
+  <img src="assets/about-en-light.svg" width="100%" alt="About Fenju Fu: iFlytek Open Source DevRel; Peking University; community building and upstream contributions.">
 </picture>
 
 <p align="center">
-  <a href="mailto:fufenjupku@gmail.com"><img src="https://img.shields.io/badge/Email-fufenjupku%40gmail.com-a3161b?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Peking_University-M.A.-a3161b?style=flat-square" alt="Peking University">
-  <img src="https://img.shields.io/badge/Focus-DevRel_%C2%B7_Open_Source_%C2%B7_AI_Agent-0969da?style=flat-square" alt="Focus">
+  <a href="mailto:fufenjupku@gmail.com"><img src="https://img.shields.io/badge/Email-fufenjupku%40gmail.com-8150ce?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Peking_University-M.A.-8150ce?style=flat" alt="Peking University">
+  <img src="https://img.shields.io/badge/Focus-DevRel_%C2%B7_Open_Source_%C2%B7_AI_Agent-9673ca?style=flat" alt="Focus">
 </p>
 
 ## 🚀 iFlytek Open Source
@@ -26,7 +28,10 @@
   </picture>
 </a>
 
-Projects I help run: [Astron Agent](https://github.com/iflytek/astron-agent) ![stars](https://img.shields.io/github/stars/iflytek/astron-agent?style=flat-square&label=%E2%98%85&color=a3161b) · [Astron RPA](https://github.com/iflytek/astron-rpa) ![stars](https://img.shields.io/github/stars/iflytek/astron-rpa?style=flat-square&label=%E2%98%85&color=a3161b) · [SkillHub](https://github.com/iflytek/skillhub) ![stars](https://img.shields.io/github/stars/iflytek/skillhub?style=flat-square&label=%E2%98%85&color=a3161b) · [Spark-X2.5](https://github.com/XHToken/Spark-X2.5)
+Projects I help run: [Astron Agent](https://github.com/iflytek/astron-agent) ![stars](https://img.shields.io/github/stars/iflytek/astron-agent?style=flat&label=%E2%98%85&color=8150ce) · [Astron RPA](https://github.com/iflytek/astron-rpa) ![stars](https://img.shields.io/github/stars/iflytek/astron-rpa?style=flat&label=%E2%98%85&color=8150ce) · [SkillHub](https://github.com/iflytek/skillhub) ![stars](https://img.shields.io/github/stars/iflytek/skillhub?style=flat&label=%E2%98%85&color=8150ce) · [Spark-X2.5](https://github.com/XHToken/Spark-X2.5)
+
+<details>
+<summary>Milestones & recognition · explore the timeline</summary>
 
 | Date | Project | Milestone |
 | :-- | :-- | :-- |
@@ -51,6 +56,8 @@ Projects I help run: [Astron Agent](https://github.com/iflytek/astron-agent) ![s
 | 2025.09 – 2026.01 | Astron Agent | #1 Chinese agent project by OpenLeaderboard activity |
 
 <sub>Source: [iFlytek Open Source Milestones](https://opensource.iflytek.com/milestone)</sub>
+
+</details>
 
 ## 🌍 Upstream Contributions
 
@@ -79,7 +86,7 @@ Bringing iFlytek models into open-source ecosystems around the world, and fixing
 
 ## 🧭 Expertise
 
-![DevRel](https://img.shields.io/badge/Developer_Relations-a3161b?style=flat-square) ![Community](https://img.shields.io/badge/Community_Building-a3161b?style=flat-square) ![Governance](https://img.shields.io/badge/Open_Source_Governance-a3161b?style=flat-square) ![Growth](https://img.shields.io/badge/Data--driven_Growth-0969da?style=flat-square) ![Events](https://img.shields.io/badge/Hackathons_%26_Events-0969da?style=flat-square) ![Content](https://img.shields.io/badge/Content_%26_Evangelism-0969da?style=flat-square) ![AI Agent](https://img.shields.io/badge/AI_Agent-MCP_·_Skills-1f2328?style=flat-square) ![Automation](https://img.shields.io/badge/Automation-GitHub_Actions-1f2328?style=flat-square&logo=githubactions&logoColor=white)
+![DevRel](https://img.shields.io/badge/Developer_Relations-8150ce?style=flat) ![Community](https://img.shields.io/badge/Community_Building-8150ce?style=flat) ![Governance](https://img.shields.io/badge/Open_Source_Governance-8150ce?style=flat) ![Growth](https://img.shields.io/badge/Data--driven_Growth-9673ca?style=flat) ![Events](https://img.shields.io/badge/Hackathons_%26_Events-9673ca?style=flat) ![Content](https://img.shields.io/badge/Content_%26_Evangelism-9673ca?style=flat) ![AI Agent](https://img.shields.io/badge/AI_Agent-MCP_·_Skills-594269?style=flat) ![Automation](https://img.shields.io/badge/Automation-GitHub_Actions-594269?style=flat&logo=githubactions&logoColor=white)
 
 ---
 

@@ -20,8 +20,8 @@ const force = process.argv.includes('--force');
 
 const FONT = `'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Arial,sans-serif`;
 const themes = {
-  light: { bg: '#ffffff', card: '#f6f8fa', border: '#d0d7de', text: '#1f2328', muted: '#59636e', accent: '#a3161b', pill: '#fff1f0' },
-  dark: { bg: '#0d1117', card: '#161b22', border: '#30363d', text: '#e6edf3', muted: '#9198a1', accent: '#ff7b72', pill: '#2d1517' },
+  light: { bg: '#fffdf7', card: '#fcf8ee', border: '#d6c8e6', text: '#493958', muted: '#796b87', accent: '#8150ce', pill: '#f0e6ff' },
+  dark: { bg: '#1c1727', card: '#241d32', border: '#514063', text: '#f3eafb', muted: '#c2b0d5', accent: '#c49bff', pill: '#342344' },
 };
 
 const locales = {
@@ -142,6 +142,7 @@ function rankCard(t, l, s, updated) {
   }).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${FONT}">
   <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="14" fill="${t.card}" stroke="${t.border}"/>
+  <path d="M32 48 Q180 53 360 48" fill="none" stroke="${t.accent}" stroke-width="2" opacity=".45"/>
   <text x="32" y="40" font-size="14" font-weight="700" fill="${t.muted}">${esc(l.cardTitle)}</text>
   <text x="32" y="114" font-size="68" font-weight="800" fill="${t.accent}">#${esc(s.rank)}</text>
   <text x="${32 + 44 * String(s.rank).length + 46}" y="112" font-size="15" fill="${t.muted}">${esc(l.ranked(s.of))}</text>
@@ -176,7 +177,7 @@ for (const l of Object.values(locales)) {
     fs.writeFileSync(path.join(assets, `rank${l.suffix}-${name}.svg`), rankCard(t, l, stats, updated));
   }
   const readmeFile = path.join(root, l.readme);
-  const readme = fs.readFileSync(readmeFile, 'utf8');
+  const readme = fs.readFileSync(readmeFile, 'utf8').replace(/\r\n/g, '\n');
   if (!marker.test(readme)) throw new Error(`astron-rank markers missing from ${l.readme}`);
   fs.writeFileSync(readmeFile, readme.replace(marker, `$1${l.line(stats)}$2`));
 }
