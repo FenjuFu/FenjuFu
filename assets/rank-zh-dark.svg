@@ -5,7 +5,7 @@
   <text x="32" y="114" font-size="68" font-weight="800" fill="#c49bff">#1</text>
   <text x="122" y="112" font-size="15" fill="#c2b0d5">/ 20 位上榜</text>
   <line x1="370" y1="56" x2="370" y2="122" stroke="#514063"/>
-  <text x="400" y="88" font-size="32" font-weight="800" fill="#f3eafb">3298</text>
+  <text x="400" y="88" font-size="32" font-weight="800" fill="#f3eafb">3299</text>
   <text x="400" y="114" font-size="13" fill="#c2b0d5">贡献值</text>
   <text x="548" y="88" font-size="32" font-weight="800" fill="#f3eafb">344</text>
   <text x="548" y="114" font-size="13" fill="#c2b0d5">Pull Requests</text>

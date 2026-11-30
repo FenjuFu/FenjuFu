@@ -5,7 +5,7 @@
   <text x="32" y="114" font-size="68" font-weight="800" fill="#8150ce">#1</text>
   <text x="122" y="112" font-size="15" fill="#796b87">/ 20 ranked</text>
   <line x1="370" y1="56" x2="370" y2="122" stroke="#d6c8e6"/>
-  <text x="400" y="88" font-size="32" font-weight="800" fill="#493958">3298</text>
+  <text x="400" y="88" font-size="32" font-weight="800" fill="#493958">3299</text>
   <text x="400" y="114" font-size="13" fill="#796b87">Contribution score</text>
   <text x="548" y="88" font-size="32" font-weight="800" fill="#493958">344</text>
   <text x="548" y="114" font-size="13" fill="#796b87">Pull requests</text>
