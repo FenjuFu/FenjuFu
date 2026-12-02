@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "stats": {
     "rank": 1,
     "of": 20,
-    "score": 3312,
+    "score": 3322,
     "prs": 346,
-    "merged": 222,
-    "issues": 160,
+    "merged": 225,
+    "issues": 161,
     "repos": 12
   }
 }
