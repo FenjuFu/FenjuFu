@@ -26,13 +26,24 @@
   </picture>
 </a>
 
-参与运营的项目：[Astron Agent](https://github.com/iflytek/astron-agent) ![stars](https://img.shields.io/github/stars/iflytek/astron-agent?style=flat&label=%E2%98%85&color=8150ce) · [Astron RPA](https://github.com/iflytek/astron-rpa) ![stars](https://img.shields.io/github/stars/iflytek/astron-rpa?style=flat&label=%E2%98%85&color=8150ce) · [SkillHub](https://github.com/iflytek/skillhub) ![stars](https://img.shields.io/github/stars/iflytek/skillhub?style=flat&label=%E2%98%85&color=8150ce) · [Spark-X2.5](https://github.com/XHToken/Spark-X2.5)
+参与运营的项目
+
+- **SparkLLM** · 面向端侧部署的开源模型。[Spark-X2.6 仓库](https://github.com/XHToken/Spark-X2.6)（原名 Spark-X2.5）提供[模型下载](https://github.com/XHToken/Spark-X2.6#model-downloads)和[手机应用指南](https://github.com/XHToken/Spark-X2.6/wiki/Mobile-Apps)。
+- **Astron 生态与 SkillHub** · [Astron Agent](https://github.com/iflytek/astron-agent) ![stars](https://img.shields.io/github/stars/iflytek/astron-agent?style=flat&label=%E2%98%85&color=8150ce) · [Astron RPA](https://github.com/iflytek/astron-rpa) ![stars](https://img.shields.io/github/stars/iflytek/astron-rpa?style=flat&label=%E2%98%85&color=8150ce) · [SkillHub](https://github.com/iflytek/skillhub) ![stars](https://img.shields.io/github/stars/iflytek/skillhub?style=flat&label=%E2%98%85&color=8150ce)
+
+我维护 [Awesome Astron Workflow](https://github.com/FenjuFu/Awesome-Astron-Workflow)，收录 Astron Agent 工作流示例和社区实践案例。
+
+近期为 SkillHub 补充了 [DeepSeek Harness 快速入门与中文贡献指南](https://github.com/iflytek/skillhub/pull/1234)，并为 DeepSeek Harness 路由插件编写了[首条请求的验证步骤](https://github.com/XHToken/dsh-intelligent-router/pull/30)。
 
 <details>
 <summary>项目里程碑与荣誉 · 展开时间线</summary>
 
 | 时间 | 项目 | 里程碑 |
 | :-- | :-- | :-- |
+| 2026.11.17 | Spark-X2.5 · SkillHub | 两个项目的短文均被第三届开源技术学术大会（OSTAC 2026）录用 |
+| 2026.11.09 | SparkLLM | Spark-X2.5 和 Spark-X2.6 在六个平台累计下载与拉取突破 **500 万次**，覆盖 276 个社区衍生模型 |
+| 2026.10.27 | Spark-X2.6 | [发布 1.7B 模型](https://huggingface.co/XHToken/Spark-X2.6-1.7B) |
+| 2026.10.21 | Spark-X2.6 | [发布 4B 模型](https://huggingface.co/XHToken/Spark-X2.6-4B) |
 | 2026.09.29 | Spark-X2.5 | 分发渠道 + 社区量化 / 微调合计下载突破 **100 万** |
 | 2026.09.15 | Astron Agent | 接入 Linux Foundation [LFX Insights](https://insights.linuxfoundation.org/project/astron-agent) |
 | 2026.09.11 | Spark-X2.5 | 金算奖 · 端侧智能创新奖 |
@@ -59,7 +70,9 @@
 
 ## 🌍 上游开源贡献 · Upstream Contributions
 
-把讯飞模型接进海内外开源生态，顺手修掉沿途遇到的 bug。部分已合并 PR：
+我为 [Goose](https://github.com/aaif-goose/goose/pull/9837) 和 [Dapr Agents](https://github.com/dapr/dapr-agents/pull/672) 接入了讯飞模型，并为 [ClickHouse MCP](https://github.com/ClickHouse/mcp-clickhouse/pull/269) 增加了可选的查询结果大小限制。
+
+部分已合并 PR
 
 | 方向 | 已合并 PR |
 | :-- | :-- |
