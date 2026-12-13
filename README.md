@@ -28,13 +28,24 @@
   </picture>
 </a>
 
-Projects I help run: [Astron Agent](https://github.com/iflytek/astron-agent) ![stars](https://img.shields.io/github/stars/iflytek/astron-agent?style=flat&label=%E2%98%85&color=8150ce) · [Astron RPA](https://github.com/iflytek/astron-rpa) ![stars](https://img.shields.io/github/stars/iflytek/astron-rpa?style=flat&label=%E2%98%85&color=8150ce) · [SkillHub](https://github.com/iflytek/skillhub) ![stars](https://img.shields.io/github/stars/iflytek/skillhub?style=flat&label=%E2%98%85&color=8150ce) · [Spark-X2.5](https://github.com/XHToken/Spark-X2.5)
+Projects I support
+
+- **SparkLLM** — Open models for on-device use in the [Spark-X2.6 repository](https://github.com/XHToken/Spark-X2.6), formerly named Spark-X2.5. [Model downloads](https://github.com/XHToken/Spark-X2.6#model-downloads) · [Mobile apps](https://github.com/XHToken/Spark-X2.6/wiki/Mobile-Apps)
+- **Astron and SkillHub** — [Astron Agent](https://github.com/iflytek/astron-agent) ![stars](https://img.shields.io/github/stars/iflytek/astron-agent?style=flat&label=%E2%98%85&color=8150ce) · [Astron RPA](https://github.com/iflytek/astron-rpa) ![stars](https://img.shields.io/github/stars/iflytek/astron-rpa?style=flat&label=%E2%98%85&color=8150ce) · [SkillHub](https://github.com/iflytek/skillhub) ![stars](https://img.shields.io/github/stars/iflytek/skillhub?style=flat&label=%E2%98%85&color=8150ce)
+
+I maintain [Awesome Astron Workflow](https://github.com/FenjuFu/Awesome-Astron-Workflow), a collection of Astron Agent workflow examples and community use cases.
+
+Recent work includes adding a [DeepSeek Harness quickstart and Chinese contribution guide to SkillHub](https://github.com/iflytek/skillhub/pull/1234) and documenting [how to verify the first request through the DeepSeek Harness router](https://github.com/XHToken/dsh-intelligent-router/pull/30).
 
 <details>
 <summary>Milestones & recognition · explore the timeline</summary>
 
 | Date | Project | Milestone |
 | :-- | :-- | :-- |
+| 2026.11.17 | Spark-X2.5 · SkillHub | Both projects had short papers accepted at OSTAC 2026 |
+| 2026.11.09 | SparkLLM | Spark-X2.5 and Spark-X2.6 surpassed **5 million cumulative downloads and pulls** across six platforms, including 276 community derivatives |
+| 2026.10.27 | Spark-X2.6 | [Released the 1.7B model](https://huggingface.co/XHToken/Spark-X2.6-1.7B) |
+| 2026.10.21 | Spark-X2.6 | [Released the 4B model](https://huggingface.co/XHToken/Spark-X2.6-4B) |
 | 2026.09.29 | Spark-X2.5 | Passed **1 million** combined downloads (distribution channels + community quantizations / fine-tunes) |
 | 2026.09.15 | Astron Agent | Onboarded to Linux Foundation [LFX Insights](https://insights.linuxfoundation.org/project/astron-agent) |
 | 2026.09.11 | Spark-X2.5 | Jinsuan Award · Edge Intelligence Innovation Award |
@@ -61,7 +72,9 @@ Projects I help run: [Astron Agent](https://github.com/iflytek/astron-agent) ![s
 
 ## 🌍 Upstream Contributions
 
-Bringing iFlytek models into open-source ecosystems around the world, and fixing the bugs I run into along the way. Selected merged PRs:
+I added iFlytek model providers to [Goose](https://github.com/aaif-goose/goose/pull/9837) and [Dapr Agents](https://github.com/dapr/dapr-agents/pull/672), and added an opt-in response size limit for query results in [ClickHouse MCP](https://github.com/ClickHouse/mcp-clickhouse/pull/269).
+
+Selected merged PRs
 
 | Area | Merged PRs |
 | :-- | :-- |
