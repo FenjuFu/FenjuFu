@@ -3,7 +3,7 @@
   <path d="M32 48 Q180 53 360 48" fill="none" stroke="#c49bff" stroke-width="2" opacity=".45"/>
   <text x="32" y="40" font-size="14" font-weight="700" fill="#c2b0d5">Astron 社区贡献榜 · 讯飞开源智能体与模型生态</text>
   <text x="32" y="114" font-size="68" font-weight="800" fill="#c49bff">#1</text>
-  <text x="122" y="112" font-size="15" fill="#c2b0d5">/ 35 位上榜</text>
+  <text x="122" y="112" font-size="15" fill="#c2b0d5">/ 36 位上榜</text>
   <line x1="370" y1="56" x2="370" y2="122" stroke="#514063"/>
   <text x="400" y="88" font-size="32" font-weight="800" fill="#f3eafb">3451</text>
   <text x="400" y="114" font-size="13" fill="#c2b0d5">贡献值</text>
@@ -13,5 +13,5 @@
   <text x="696" y="114" font-size="13" fill="#c2b0d5">已合并 PR</text>
   <text x="844" y="88" font-size="32" font-weight="800" fill="#f3eafb">180</text>
   <text x="844" y="114" font-size="13" fill="#c2b0d5">Issues</text>
-  <text x="32" y="152" font-size="12" fill="#c2b0d5">覆盖 13 个仓库 · 数据更新于 2026-12-17 · 每 3 小时自动同步</text>
+  <text x="32" y="152" font-size="12" fill="#c2b0d5">覆盖 13 个仓库 · 数据更新于 2026-12-18 · 每 3 小时自动同步</text>
 </svg>
