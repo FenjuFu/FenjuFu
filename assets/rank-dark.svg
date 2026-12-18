@@ -3,7 +3,7 @@
   <path d="M32 48 Q180 53 360 48" fill="none" stroke="#c49bff" stroke-width="2" opacity=".45"/>
   <text x="32" y="40" font-size="14" font-weight="700" fill="#c2b0d5">Astron Community Leaderboard · iFlytek Open Source Agent &amp; Model Ecosystem</text>
   <text x="32" y="114" font-size="68" font-weight="800" fill="#c49bff">#1</text>
-  <text x="122" y="112" font-size="15" fill="#c2b0d5">/ 36 ranked</text>
+  <text x="122" y="112" font-size="15" fill="#c2b0d5">/ 38 ranked</text>
   <line x1="370" y1="56" x2="370" y2="122" stroke="#514063"/>
   <text x="400" y="88" font-size="32" font-weight="800" fill="#f3eafb">3451</text>
   <text x="400" y="114" font-size="13" fill="#c2b0d5">Contribution score</text>
